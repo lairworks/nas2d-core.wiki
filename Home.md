@@ -11,9 +11,9 @@ Every release of NAS2D includes a copy of the documentation distributed with it.
 
 [The Basics](the-basics)
 
-[Event Handler](event-handler)
-
 [States](states)
+
+[Event System](event-system)
 
 ## Tutorials
 
