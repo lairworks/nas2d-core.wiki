@@ -4,6 +4,12 @@ The following sections describe the various objects available for you to use in 
 
 ---
 
+### Game
+
+For a quick and easy way to start your application, you can create a Game object that will handle instantiation of all of the utility objects, provide you options for mounting additional file paths and archives and gives you a default application loop.
+
+---
+
 ### Filesystem
 
 The Filesystem provides a virtual filesystem that can seamlessly read files from archives and can read and write files from the host operating system's native FS. When using the Filesystem object, the application can only read and write to specified directory paths.
@@ -35,3 +41,9 @@ Games and applications need a way of responding to input from the keyboard, joys
 ### Configuration
 
 The Configuration object is optional and provides a simple way to store and retrieve application configuration options applicable to typical games as well as custom defined key/value paired values.
+
+---
+
+### StateManager
+
+This is a convenience object provided as a simple means of managing State objects. Generally speaking you won't work with these directly unless you opt to not use the Game object's implementation.
