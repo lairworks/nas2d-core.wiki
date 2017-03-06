@@ -26,4 +26,6 @@ Every release of NAS2D includes a copy of the documentation distributed with it.
 
 [Exceptions & Exception Handling in NAS2D](Exceptions-&-Exception-Handling-in-NAS2D)
 
+## Miscellaneous
+
 [Random Numbers](Random-Numbers)
