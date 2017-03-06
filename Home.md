@@ -22,6 +22,6 @@ Every release of NAS2D includes a copy of the documentation distributed with it.
 
 ## Advanced
 
-[Signals](sigslots)
+[Signals](Signal-&-Slots)
 
 [Exceptions & Exception Handling in NAS2D](Exceptions-&-Exception-Handling-in-NAS2D)
