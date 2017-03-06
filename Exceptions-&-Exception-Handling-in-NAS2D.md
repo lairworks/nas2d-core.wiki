@@ -2,26 +2,56 @@ NAS2D defines a number of objects that are thrown when exceptions occur. These a
 
 ## Filesystem
 
-`filesystem_backend_init_failure` Thrown when the [Filesystem](filesystem) is unable to initialize itself.
+**`filesystem_backend_init_failure`**
 
-`filesystem_not_initialized` Thrown when any Filesystem function is called before the `Filesystem::init()` is called.
+Thrown when the [Filesystem](filesystem) is unable to initialize itself.
 
-`filesystem_already_initialized`
+**`filesystem_not_initialized`**
 
-`filesystem_file_handle_still_open`
+Thrown when any Filesystem function is called before the `Filesystem::init()` is called.
 
-`image_bad_data`
+**`filesystem_already_initialized`**
 
-`image_null_data`
+Thrown when `Filesystem::int()` is called when the Filesystem is already initialized.
 
-`image_unsupported_bit_depth`
+**`filesystem_file_handle_still_open`**
 
-`mixer_backend_init_failure`
+Thrown when the Filesystem tries to close a file handle but the operation fails.
 
-`renderer_no_glsl`
+## Image Resource
 
-`renderer_backend_init_failure`
+**`image_bad_data`**
 
-`renderer_window_creation_failure`
+Thrown when an Image resource contains an invalid pixel buffer.
 
-`renderer_opengl_context_failure`
+**`image_null_data`**
+
+Thrown when an Image resource contains no data in its pixel buffer.
+
+**`image_unsupported_bit_depth`**
+
+Thrown when attempting to load or perform operations on an image file in an 8-bit or 16-bit format.
+
+## Mixer
+
+**`mixer_backend_init_failure`**
+
+Thrown when a derived Mixer type is unable to initialize itself.
+
+## Renderer
+
+**`renderer_no_glsl`**
+
+OpenGL Renderer throws this when no GLSL shading language is available.
+
+**`renderer_backend_init_failure`**
+
+Thrown when a derived Renderer type is unable to initialize itself.
+
+**`renderer_window_creation_failure`**
+
+Thrown when a window context can't be created.
+
+**`renderer_opengl_context_failure`**
+
+OpenGL Renderer throws this when an OpenGL context can't be created.
