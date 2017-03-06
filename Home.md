@@ -7,6 +7,7 @@ While it attempts to be as simple and easy to work with as possible, like any li
 Every release of NAS2D includes a copy of the documentation distributed with it. You can also view the online documentation here: http://www.lairworks.com/nas2d_doc/
 
 ## Introduction
+
 [Core Objects](core-objects)
 
 [The Basics](the-basics)
@@ -15,8 +16,12 @@ Every release of NAS2D includes a copy of the documentation distributed with it.
 
 [Event System](event-system)
 
-[Signals](sigslots)
-
 ## Tutorials
 
 [Hello World](tutorial-1)
+
+## Advanced
+
+[Signals](sigslots)
+
+[Exceptions](exceptions)
