@@ -51,3 +51,9 @@ These calls will return a reference to the object type requested and will allow 
 	r.drawPixel(10, 10, 255, 0, 255, 255);
 	
 	m.playSound(sound);
+
+### Exceptions & Exception Safety
+
+*NAS2D* performs a lot of checks to ensure that the data and information passed into it makes sense. *NAS2D* does not attempt to correct errors and in many cases will throw an exception if it finds something out of place. As the end user of the API, you can catch specific errors you might expect or you an use a generic exception handler to gracefully terminate your application.
+
+For example, if you want to load a bitmap font with a glyph size of 8x8 and an image size of 128x128, the expected glyph width/height will be 8. If either of these are not 8 or the image size is not 128x128 `Font` will throw `NAS2D::font_invalid_glyph_map`.
