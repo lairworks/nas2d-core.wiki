@@ -34,7 +34,7 @@ In the above example code, several parameters are passed to a `Game` object's co
 
 ### What are State's?
 
-States represent logical states in your program. For instance a title screen, an options screen, the main game screen, save and load screens, etc. Your state objects will derive from the State object and must overload two virtual functions, void `initialize()` and State* `update()`. These are called by the `StateManager` object which is handled by the Game object created above.
+States represent logical states in your program. For instance a title screen, an options screen, the main game screen, save and load screens, etc. Your state objects will derive from the State object and must overload two virtual functions, `void initialize()` and `State* update()`. These are called by the `StateManager` object which is handled by the Game object created above.
 
 ### Using Core Objects
 
