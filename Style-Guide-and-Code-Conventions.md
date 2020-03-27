@@ -1,5 +1,3 @@
-# Style Guide and Code Conventions used in NAS2D
-
 As with any project, some coding conventions and stylistic guides should be adhered to when submitting code for review.
 
 ## Commenting & Documentation
